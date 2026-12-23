@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang='id' data-theme='dark'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <meta name='theme-color' content='#071426'>
+  <meta name='description' content='SCIENCEVERSE adalah ruang belajar digital untuk memahami sains, teknologi, alam, dan penelitian melalui materi interaktif yang bersumber jelas.'>
+  <title>SCIENCEVERSE — Explore, Discover, Understand</title>
+  <link rel='icon' href='assets/icons/atom.svg' type='image/svg+xml'>
+  <link rel='preconnect' href='https://fonts.googleapis.com'>
+  <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+  <link href='https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+  <link rel='stylesheet' href='style.css?v=2'>
+  <script src='script.js?v=2' defer></script>
+</head>
+<body>
+  <a class='skip-link' href='#main'>Lewati ke konten utama</a>
+  <div class='reading-progress' id='reading-progress' aria-hidden='true'></div>
+  <header class='site-header' id='top'>
+    <div class='container header-inner'>
+      <a class='brand' href='#top' aria-label='SCIENCEVERSE, kembali ke awal'>
+        <img src='assets/icons/atom.svg' alt='' width='36' height='36'>
+        <span class='brand-wordmark'>SCIENCE<span>VERSE</span><small>EXPLORE · DISCOVER · UNDERSTAND</small></span>
+      </a>
+      <button class='menu-toggle' id='menu-toggle' type='button' aria-label='Buka navigasi' aria-expanded='false' aria-controls='primary-navigation'><span></span><span></span></button>
+      <nav class='primary-navigation' id='primary-navigation' aria-label='Navigasi utama'>
+        <a href='#explore'>Belajar</a><a href='#research'>Riset</a><a href='#lab'>Lab interaktif</a><a href='#videos'>Video</a><a href='#about'>Tentang</a>
+      </nav>
+      <div class='header-actions'>
+        <button class='icon-button theme-toggle' id='theme-toggle' type='button' aria-label='Aktifkan tema terang'><span id='theme-icon' aria-hidden='true'></span><span class='theme-label' id='theme-label'>Tema terang</span></button>
+        <a class='header-cta' href='#contact'>Hubungi <span aria-hidden='true'>&rarr;</span></a>
+      </div>
+    </div>
+  </header>
+  <main id='main'>
+    <section class='hero-section'>
+      <div class='container hero-layout'>
+        <div class='hero-copy'>
+          <p class='eyebrow'><span class='status-pulse'></span> RUANG BELAJAR UNTUK RASA INGIN TAHU</p>
+          <h1>Explore the World <span>Through Science.</span></h1>
+          <p class='hero-description'>Dari partikel terkecil hingga galaksi terjauh, pahami bagaimana dunia bekerja lewat materi ringkas, eksperimen interaktif, dan riset yang bisa ditelusuri.</p>
+          <div class='hero-actions'><a class='button button-primary' href='#explore'>Mulai Belajar <span aria-hidden='true'>&rarr;</span></a><a class='button button-quiet' href='#research'><span class='play-mark' aria-hidden='true'>&#9654;</span> Jelajahi Riset</a></div>
+          <form class='global-search' id='global-search-form' role='search'>
+            <label class='visually-hidden' for='global-search'>Cari materi atau penelitian</label>
+            <svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='10.8' cy='10.8' r='6.8'></circle><path d='m16 16 4.2 4.2'></path></svg>
+            <input id='global-search' type='search' placeholder='Cari topik, konsep, atau riset...' autocomplete='off'>
+            <button type='submit' aria-label='Cari'>Cari</button>
+          </form>
+          <p class='search-summary' id='search-summary' aria-live='polite'>Jelajahi 8 bidang ilmu dan riset terverifikasi.</p>
+          <div class='hero-proof'><div class='avatar-stack' aria-hidden='true'><span>S</span><span>+</span></div><p>Belajar dengan rasa ingin tahu.<br><span>Referensi jelas, konsep lebih dekat.</span></p></div>
+        </div>
+        <div class='hero-visual' aria-label='Ilustrasi sains: planet, atom, dan orbit'>
+          <div class='visual-grid' aria-hidden='true'></div><div class='visual-orbit visual-orbit-one' aria-hidden='true'><i></i></div><div class='visual-orbit visual-orbit-two' aria-hidden='true'><i></i></div><div class='visual-glow' aria-hidden='true'></div>
+          <img class='science-illustration' src='assets/images/scienceverse-hero.svg' alt='Ilustrasi planet bercincin, struktur atom, dan molekul' width='720' height='620'>
+          <div class='visual-note note-top'><span class='note-dot'></span> OBSERVATORY / 01</div><div class='visual-note note-bottom'><span>FIELD NOTE</span><strong>Curiosity is a method.</strong></div><div class='visual-coordinate' aria-hidden='true'>06&deg; 12&#8242; N<br>106&deg; 49&#8242; E</div>
+        </div>
+      </div>
+      <div class='container metrics-bar' aria-label='Statistik SCIENCEVERSE'>
+        <div class='metric'><strong id='stat-lessons'>8</strong><span>materi pengantar</span></div><div class='metric'><strong id='stat-categories'>8</strong><span>bidang ilmu</span></div><div class='metric'><strong id='stat-studies'>3</strong><span>riset terverifikasi</span></div><div class='metric metric-note'><span class='metric-spark' aria-hidden='true'>&#10022;</span><span>Belajar sepanjang hayat,<br>selangkah demi selangkah.</span></div>
+      </div>
+    </section>
+    <section class='source-ribbon' aria-label='Sumber referensi'><div class='container ribbon-inner'><span>BERDASARKAN SUMBER</span><strong>NASA</strong><i></i><strong>OpenStax</strong><i></i><strong>WHO</strong><i></i><strong>Jurnal ilmiah</strong></div></section>
+    <section class='section section-explore' id='explore'>
+      <div class='container'>
+        <div class='section-heading reveal'><div><p class='eyebrow section-kicker'><span>01</span> / EXPLORE THE SCIENCES</p><h2>Mulai dari <span>rasa ingin tahu.</span></h2></div><p class='section-intro'>Pilih bidang yang menarik perhatianmu. Setiap ringkasan menghubungkan konsep, contoh sehari-hari, dan referensi untuk belajar lebih jauh.</p></div>
+        <div class='category-grid' id='category-grid' aria-label='Pilih kategori ilmu'></div>
+        <div class='library-toolbar' id='materials'><div><p class='eyebrow section-kicker'><span>LEARNING LIBRARY</span></p><h3>Materi pilihan <span class='result-count' id='lesson-count'></span></h3></div><div class='toolbar-actions'><button class='text-button' id='show-all-topics' type='button' aria-pressed='true'>Semua materi</button><button class='saved-filter' id='show-bookmarks' type='button' aria-pressed='false'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.8L6 21z'></path></svg>Tersimpan <span id='bookmark-count'>0</span></button></div></div>
+        <div class='lesson-grid' id='lesson-grid' aria-live='polite'></div>
+        <div class='learning-progress'><div class='progress-orbit' aria-hidden='true'><span></span></div><div class='progress-copy'><p class='eyebrow'>YOUR LEARNING TRAIL</p><h3>Teruskan perjalananmu.</h3><p id='progress-label'>Belum ada materi yang ditandai selesai. Buka materi, lalu pilih “Tandai sudah dipelajari”.</p></div><div class='progress-meter-wrap'><strong><span id='progress-count'>0</span><small> / 8 materi</small></strong><progress id='progress-meter' max='8' value='0' aria-label='Progres materi dipelajari'>0</progress></div></div>
+      </div>
+    </section>
+    <section class='section research-section' id='research'>
+      <div class='container'>
+        <div class='section-heading reveal'><div><p class='eyebrow section-kicker'><span>02</span> / RESEARCH ROOM</p><h2>Riset nyata.<br><span>Pertanyaan terbuka.</span></h2></div><p class='section-intro'>Baca ringkasan penelitian primer dengan latar belakang, metode, hasil, batasan, dan tautan menuju sumber aslinya.</p></div>
+        <div class='research-tools'><div class='research-filters' role='group' aria-label='Filter kategori penelitian'><button class='filter-chip is-active' type='button' data-research-filter='all' aria-pressed='true'>Semua</button><button class='filter-chip' type='button' data-research-filter='physics' aria-pressed='false'>Fisika</button><button class='filter-chip' type='button' data-research-filter='astronomy' aria-pressed='false'>Astronomi</button><button class='filter-chip' type='button' data-research-filter='environment' aria-pressed='false'>Lingkungan</button></div>
+          <label class='research-search'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='10.8' cy='10.8' r='6.8'></circle><path d='m16 16 4.2 4.2'></path></svg><span class='visually-hidden'>Cari penelitian</span><input id='research-search' type='search' placeholder='Cari judul atau topik riset...'></label>
+        </div>
+        <p class='research-status' id='research-status' aria-live='polite'></p><div class='research-grid' id='research-grid'></div><p class='research-disclaimer'><span aria-hidden='true'>i</span> Ringkasan disederhanakan untuk pembelajaran. Baca artikel sumber untuk konteks, detail metode, dan batasan lengkap.</p>
+      </div>
+    </section>
+    <section class='section lab-section' id='lab'>
+      <div class='container'>
+        <div class='section-heading reveal'><div><p class='eyebrow section-kicker'><span>03</span> / LEARNING LAB</p><h2>Jangan hanya membaca.<br><span>Coba, amati, pahami.</span></h2></div><p class='section-intro'>Eksplorasi konsep melalui kuis, model sederhana, dan kartu istilah. Simulasi ini bersifat edukatif, bukan pengganti pengukuran eksperimen.</p></div>
+        <div class='lab-grid'>
+          <article class='lab-card quiz-card reveal'><div class='lab-card-heading'><span class='lab-index'>LAB / 01</span><span class='lab-icon lab-icon-quiz' aria-hidden='true'>?</span></div><p class='eyebrow'>KNOWLEDGE CHECK</p><h3>Uji pemahamanmu.</h3><p class='lab-description'>Empat pertanyaan singkat lintas bidang. Jawaban dan penjelasan muncul setelah kamu mengirim kuis.</p><form id='quiz-form'><div id='quiz-questions'></div><button class='button button-primary button-full' type='submit'>Periksa jawaban <span aria-hidden='true'>&rarr;</span></button></form><div class='quiz-result' id='quiz-result' aria-live='polite' hidden></div><button class='button button-outline button-full' id='restart-quiz' type='button' hidden>Ulangi kuis</button></article>
+          <article class='lab-card simulation-card reveal'><div class='lab-card-heading'><span class='lab-index'>LAB / 02</span><span class='lab-icon lab-icon-sim' aria-hidden='true'><span></span></span></div><p class='eyebrow'>PHYSICS SIMULATION</p><h3>Jatuh bebas, selangkah demi selangkah.</h3><p class='lab-description'>Ubah ketinggian dan amati perkiraan waktu jatuh pada model ideal tanpa hambatan udara.</p>
+            <div class='experiment-stage' id='experiment-stage' aria-label='Animasi model benda jatuh bebas'><div class='stage-stars' aria-hidden='true'></div><div class='stage-ruler' aria-hidden='true'><span>h</span></div><div class='fall-object' id='fall-object' aria-hidden='true'></div><div class='stage-ground' aria-hidden='true'></div><span class='stage-label'>MODEL GRAVITASI BUMI</span></div>
+            <label class='range-label' for='height-range'><span>Ketinggian</span><strong><span id='height-value'>10</span> m</strong></label><input class='height-range' id='height-range' type='range' min='1' max='50' value='10' step='1'>
+            <div class='simulation-results'><div><span>Perkiraan waktu</span><strong id='fall-time'>1,43 s</strong></div><div><span>Kecepatan akhir</span><strong id='fall-speed'>14,0 m/s</strong></div></div><p class='formula-note'>Model: t = &radic;(2h/g), v = &radic;(2gh), g = 9,81 m/s&sup2;. Hasil mengabaikan hambatan udara.</p><button class='button button-outline button-full' id='run-simulation' type='button'>Jalankan simulasi <span aria-hidden='true'>&rarr;</span></button><p class='simulation-status visually-hidden' id='simulation-status' aria-live='polite'></p>
+          </article>
+        </div>
+        <article class='flashcard-panel reveal'><div class='flashcard-intro'><p class='eyebrow section-kicker'><span>LAB / 03</span> / SCIENCE FLASHCARDS</p><h3>Satu istilah baru,<br><span>satu langkah lebih jauh.</span></h3><p>Ketuk kartu untuk melihat penjelasan. Coba jelaskan kembali dengan kata-katamu sendiri.</p><div class='flashcard-controls'><button class='button button-outline' id='previous-card' type='button' aria-label='Kartu sebelumnya'>&larr;</button><span id='flashcard-position' aria-live='polite'>1 / 4</span><button class='button button-outline' id='next-card' type='button' aria-label='Kartu berikutnya'>&rarr;</button></div></div><button class='flashcard' id='flashcard' type='button' aria-pressed='false' aria-label='Balik kartu untuk melihat definisi'><span class='flashcard-side-label' id='flashcard-side-label'>ISTILAH</span><strong id='flashcard-term'>Hipotesis</strong><span class='flashcard-hint' id='flashcard-hint'>Ketuk untuk membalik kartu</span><span class='flashcard-decoration' aria-hidden='true'>&#10022;</span></button></article>
+      </div>
+    </section>
+    <section class='section video-section' id='videos'><div class='container'><div class='section-heading reveal'><div><p class='eyebrow section-kicker'><span>04</span> / SCIENCE VIDEO LIBRARY</p><h2>Ide besar, <span>penjelasan visual.</span></h2></div><p class='section-intro'>Video dari kanal resmi NASA. Pemutar YouTube dimuat hanya setelah tombol putar dipilih.</p></div><div class='video-filters' role='group' aria-label='Filter video edukasi'><button class='filter-chip is-active' type='button' data-video-filter='all' aria-pressed='true'>Semua video</button><button class='filter-chip' type='button' data-video-filter='physics' aria-pressed='false'>Fisika</button><button class='filter-chip' type='button' data-video-filter='astronomy' aria-pressed='false'>Astronomi</button><button class='filter-chip' type='button' data-video-filter='technology' aria-pressed='false'>Teknologi</button><button class='filter-chip' type='button' data-video-filter='environment' aria-pressed='false'>Lingkungan</button></div><div class='video-grid' id='video-grid'></div><p class='video-note'>Video diputar melalui embed resmi YouTube. Ketersediaan pemutaran dapat mengikuti pengaturan wilayah dan pemilik video.</p></div></section>
+    <section class='section about-section' id='about'><div class='container about-layout'><div class='about-art reveal' aria-hidden='true'><div class='about-planet'></div><div class='about-ring'></div><span class='about-art-label'>OBSERVE<br>QUESTION<br>UNDERSTAND</span></div><div class='about-copy reveal'><p class='eyebrow section-kicker'><span>05</span> / ABOUT SCIENCEVERSE</p><h2>Ilmu pengetahuan tumbuh saat <span>dibagikan.</span></h2><p>SCIENCEVERSE dirancang sebagai titik awal yang ramah untuk belajar sains. Materi disusun ringkas, istilah dijelaskan dengan bahasa sederhana, dan riset selalu disertai sumber agar pembaca dapat memeriksanya sendiri.</p><div class='about-principles'><div><span>01</span><strong>Rasa ingin tahu</strong><p>Mulai dari pertanyaan, bukan hafalan.</p></div><div><span>02</span><strong>Jujur pada bukti</strong><p>Bedakan hasil riset, model, dan simulasi.</p></div><div><span>03</span><strong>Belajar terbuka</strong><p>Telusuri referensi primer dan terus bertanya.</p></div></div></div></div></section>
+    <section class='section contact-section' id='contact'><div class='container'><div class='contact-panel reveal'><div class='contact-copy'><p class='eyebrow'><span class='status-pulse'></span> KEEP THE QUESTIONS COMING</p><h2>Punya pertanyaan<br>atau saran materi?</h2><p>Bagikan topik yang ingin kamu pelajari. Form ini menyimpan draft hanya di browser ini; tidak mengirim pesan ke server.</p></div><form class='feedback-form' id='feedback-form'><label for='feedback-name'>Nama</label><input id='feedback-name' name='name' autocomplete='name' maxlength='80' required placeholder='Nama kamu'><label for='feedback-email'>Email <span>(opsional)</span></label><input id='feedback-email' name='email' type='email' autocomplete='email' maxlength='120' placeholder='nama@email.com'><label for='feedback-message'>Pesan atau topik</label><textarea id='feedback-message' name='message' rows='3' maxlength='1000' required placeholder='Topik yang ingin kamu jelajahi...'></textarea><div class='feedback-actions'><button class='button button-primary' type='submit'>Simpan draft <span aria-hidden='true'>&rarr;</span></button><button class='text-button clear-draft' id='clear-draft' type='button' hidden>Hapus draft</button></div><p class='feedback-status' id='feedback-status' aria-live='polite'>Draft hanya tersimpan di browser perangkat ini.</p></form><div class='contact-orbit' aria-hidden='true'></div></div></div></section>
+  </main>
+  <footer class='site-footer'><div class='container footer-main'><a class='brand footer-brand' href='#top'><img src='assets/icons/atom.svg' alt='' width='32' height='32'><span class='brand-wordmark'>SCIENCE<span>VERSE</span><small>EXPLORE · DISCOVER · UNDERSTAND</small></span></a><p>Belajar dengan rasa ingin tahu. Memahami dengan bukti.</p><a class='back-top-link' href='#top'>Kembali ke atas <span aria-hidden='true'>&uarr;</span></a></div><div class='container footer-bottom'><span>&copy; <span id='current-year'></span> SCIENCEVERSE</span><span>Materi edukasi dengan referensi yang dapat ditelusuri.</span><a href='https://www.youtube.com/@NASAScience' target='_blank' rel='noopener noreferrer'>Kanal NASA Science <span aria-hidden='true'>&nearr;</span></a></div></footer>
+  <dialog class='detail-dialog' id='lesson-dialog' aria-labelledby='lesson-dialog-title'><button class='dialog-close' id='close-lesson-dialog' type='button' aria-label='Tutup materi'>&times;</button><div id='lesson-dialog-content'></div></dialog>
+  <dialog class='detail-dialog research-dialog' id='research-dialog' aria-labelledby='research-dialog-title'><button class='dialog-close' id='close-research-dialog' type='button' aria-label='Tutup ringkasan riset'>&times;</button><div id='research-dialog-content'></div></dialog>
+  <div class='toast' id='toast' role='status' aria-live='polite'></div><button class='back-to-top' id='back-to-top' type='button' aria-label='Kembali ke atas'>&uarr;</button>
+</body>
+</html>
